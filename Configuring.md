@@ -1,11 +1,3 @@
-## TL; DR
-
-Help is all you need
-
-```sh
-mihomosh config help
-```
-
 ## Edit Configurations
 
 It'll use editor from `EDITOR` environment variable or `vim` as fallback.
