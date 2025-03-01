@@ -1,3 +1,7 @@
+> [!WARNING]
+> Only remote profiles support updating!  
+> For local profiles, you should just [edit profile data](https://github.com/SamuNatsu/mihomosh/wiki/Subscription-Profiles-%E2%80%90-List,-Create,-Delete,-Edit-&-View#edit-profile-data) instead!
+
 ## Update All Remote Profiles
 
 You can use alias `up` to replace `update`.
