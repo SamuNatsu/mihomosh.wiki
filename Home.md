@@ -6,4 +6,4 @@ Welcome to the Mihomosh wiki!
 > If there is no Mihomo deployed on your machine, please deploy it first.
 
 > [!NOTE]
-> Wiki sidebar pages/folders follows a "🚧" means work in progress.
+> Wiki sidebar pages/folders follows a "🚧" means wiki contents are working in progress.
