@@ -6,7 +6,7 @@ You can use alias `up` to replace `update`.
 mihomosh profile update
 ```
 
-## Update Specific Profile
+## Update Specific Remote Profile
 
 You can use alias `up` to replace `update`.  
 UUID or name of the profile can be use to specify the profile.
