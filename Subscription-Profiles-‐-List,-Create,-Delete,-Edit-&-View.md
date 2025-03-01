@@ -18,6 +18,9 @@ mihomosh profile new
 
 ## Delete Profile
 
+> [!CAUTION]
+> IT IS **DANGEROUS**!
+
 You can use aliases `del` and `rm` to replace `new`.  
 UUID or name of the profile can be use to specify the profile.
 
